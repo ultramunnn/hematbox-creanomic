@@ -1,0 +1,8 @@
+/bin/
+/vendor/
+/.env
+*.exe
+*.log
+*.out
+/.history
+/tmp
